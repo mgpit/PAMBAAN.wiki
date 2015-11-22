@@ -1,9 +1,9 @@
 # Table of Contents
 
-    Description
-    Current Version
-    Installation
-    Integration with Bugzilla
+[[Description|#description]]
+[[Current Version|#current_version]]
+[[Installation|#installation]]
+[[Integration with Bugzilla|integration_with_bugzilla]]
 
 # Description
 
