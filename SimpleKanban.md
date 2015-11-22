@@ -1,9 +1,5 @@
-# Table of Contents
 
-[[Description|#description]]
-[[Current Version|#current_version]]
-[[Installation|#installation]]
-[[Integration with Bugzilla|integration_with_bugzilla]]
+***
 
 # Description
 
@@ -24,15 +20,15 @@ Current Version is v.04. Older versions will not be available.
 * The extension now displays itself as SimpleKanban ...
     ... but one can configure this in the variables-end.none.tmpl
 * You can now define two thresholds per Lane
-** A Warning Threshold indicating the number of bugs wherefrom to warn that the lane will soon be “full”
-** An Overload Threshold indicating the number of bugs wherefrom the lane will be considered “full” 
+    * A Warning Threshold indicating the number of bugs wherefrom to warn that the lane will soon be “full”
+    * An Overload Threshold indicating the number of bugs wherefrom the lane will be considered “full” 
    The board will not enforce the Overload Threshold, though, as the lanes are not populated explicitely with bugs but by a named search.
-** You can size the width of the lanes. Before all lanes had the same width. Now you can define that a lane is two or three times wide compared to normal.
+    * You can size the width of the lanes. Before all lanes had the same width. Now you can define that a lane is two or three times wide compared to normal.
 
 ## What's new with v0.4.n?
 
-** Group access control. Assign a board to one or many groups. These boards will be availabe to users in this group, only.
-** v0.4.1 tweaks the named query/shared search: The result will not include bugs for which the user is the reporter or on the cc list.
+* Group access control. Assign a board to one or many groups. These boards will be availabe to users in this group, only.
+* v0.4.1 tweaks the named query/shared search: The result will not include bugs for which the user is the reporter or on the cc list.
 
 ### Upcoming
 
